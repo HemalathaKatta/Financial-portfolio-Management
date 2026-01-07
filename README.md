@@ -1,4 +1,4 @@
-Financial Portfolio Management Using Machine Learning
+## Financial Portfolio Management Using Machine Learning
 
 Optimizing Asset Allocation Through Data-Driven Insights and Advanced Techniques
 
@@ -14,7 +14,7 @@ Key Features
 * Risk Management: Evaluates risk using metrics like Sortino Ratio, Maximum Drawdown (MDD), and Conditional Value-at-Risk (CVaR).
 * Dynamic Rebalancing: Implements Reinforcement Learning (Q-Learning) to continuously adjust asset allocation based on changing market conditions.
 
-Methodology & Workflow
+## Methodology & Workflow
 
 The project follows a structured workflow:
 
@@ -43,7 +43,7 @@ The project follows a structured workflow:
 
 
 
-Risk Management
+## Risk Management
 
 We focus on controlling portfolio variance and tail risk. Key visualizations and metrics include:
 
@@ -51,7 +51,7 @@ We focus on controlling portfolio variance and tail risk. Key visualizations and
 * CVaR Heatmap: Visualizes how different asset allocations affect tail risk (red indicates higher risk).
 * Maximum Drawdown (MDD): Measures the largest peak-to-trough decline.
 
-Future Enhancements
+## Future Enhancements
 
 * Expanded Assets: Incorporating bonds, cryptocurrencies, and real estate.
 * Advanced RL: Implementing Deep Q-Networks (DQN) or Actor-Critic methods.
